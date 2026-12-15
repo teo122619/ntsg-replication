@@ -1,0 +1,24 @@
+[project]
+name = "ntsg"
+version = "0.1.0"
+description = "Ricostruzione storica 2008-2024 del WisdomTree Global Efficient Core Index (NTSG)"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = ["certifi", "numpy>=1.26", "pandas>=2.1", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ntsg = ["fonti.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

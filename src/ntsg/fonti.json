@@ -1,0 +1,330 @@
+[
+ {
+  "file": "msci/world-990100-netr-usd-daily.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=NETR&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=990100",
+  "gruppo": "base",
+  "sha256": "a86441969f3305212f50a37da2fe78d383ae8aaf58eaf82accff0750d3e248d6"
+ },
+ {
+  "file": "msci/price-usd-daily/990100.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=990100",
+  "gruppo": "base",
+  "sha256": "040f29dea932580dbf8e4723cea3101e04dca22ae0e4ad612e1e4a974d451e36"
+ },
+ {
+  "file": "msci/price-usd-daily/984000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=984000",
+  "gruppo": "base",
+  "sha256": "8284e6fae171f5eacdf23b493856c29d5b16b4ca0f9fb3e9a37fc588d753ee44"
+ },
+ {
+  "file": "msci/price-usd-daily/982600.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=982600",
+  "gruppo": "base",
+  "sha256": "a305b58cf57d9aa2095b7dd4c7f1369c459b4e5fd4d4ac537ce04dd7d8545f36"
+ },
+ {
+  "file": "msci/price-usd-daily/939200.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=939200",
+  "gruppo": "base",
+  "sha256": "4a7e8da1f2034379d636f6a0c239878c7cb0ad58b9d2ae6cb490eb923d3deb16"
+ },
+ {
+  "file": "msci/price-usd-daily/904000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=904000",
+  "gruppo": "base",
+  "sha256": "62b6731128ce26959e45e84e4d2bb97329f68bdc63c4f51e357f19dc2e48eade"
+ },
+ {
+  "file": "msci/price-usd-daily/905600.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=905600",
+  "gruppo": "base",
+  "sha256": "3d9246ead7ccfc2e5b980d08b1b05b463d5f6935a6e51506ba1add4dc7070d0b"
+ },
+ {
+  "file": "msci/price-usd-daily/924600.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=924600",
+  "gruppo": "base",
+  "sha256": "e078ee3301b705300f985430263de631c6e461cdb8272c81c7d43c112a6066f2"
+ },
+ {
+  "file": "msci/price-usd-daily/925000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=925000",
+  "gruppo": "base",
+  "sha256": "81081ca224f90e3feb24e69d6390b7d1ee58efe1cea41b72dd0eeb13aa096696"
+ },
+ {
+  "file": "msci/price-usd-daily/928000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=928000",
+  "gruppo": "base",
+  "sha256": "169bf9a71fb899bfc73c2692c4dd9eb7e8c4b10a7e6016e35ad46b9ae1697775"
+ },
+ {
+  "file": "msci/price-usd-daily/930000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=930000",
+  "gruppo": "base",
+  "sha256": "621809148bded04303de4a4794ececde530ef67d15f992fb3247af19c2e94b2e"
+ },
+ {
+  "file": "msci/price-usd-daily/937200.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=937200",
+  "gruppo": "base",
+  "sha256": "e1df843a7fea304471ca02e387fab2b5e66e8479b4f120e9d9dbf60ac56aabc4"
+ },
+ {
+  "file": "msci/price-usd-daily/938000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=938000",
+  "gruppo": "base",
+  "sha256": "2b2f2cb2077ef60764ae4827bda836e60c44a6b805a53ad3faa235ab770efb49"
+ },
+ {
+  "file": "msci/price-usd-daily/952800.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=952800",
+  "gruppo": "base",
+  "sha256": "bb699b8dd033711e8b5fa974352ad3a378974f8380fb28547a952b0fa7bd7113"
+ },
+ {
+  "file": "msci/price-usd-daily/962000.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=962000",
+  "gruppo": "base",
+  "sha256": "6097dbc41141e0f1383c4ba0be3bf1f330d2c32e707970b6bd133ebb5e0aaf1c"
+ },
+ {
+  "file": "msci/price-usd-daily/972400.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=972400",
+  "gruppo": "base",
+  "sha256": "d81e71109e6498ffb47429765cac68d7737998fb3fad6c6038be78f111faebb6"
+ },
+ {
+  "file": "msci/price-usd-daily/300400.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=300400",
+  "gruppo": "base",
+  "sha256": "20c364bb1b57d58ef2a6a3e163aa8757fa93656b22a4bad15037fea3d68d0786"
+ },
+ {
+  "file": "msci/price-usd-daily/903600.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=903600",
+  "gruppo": "base",
+  "sha256": "4cf1feed7348f34920bf4d0c2480e5077b60953696506044199830908703cbcf"
+ },
+ {
+  "file": "msci/price-usd-daily/912400.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=912400",
+  "gruppo": "base",
+  "sha256": "3837a04636edbe19c7be80320daf40d174cd59b29b147f0ae93dac2e31881272"
+ },
+ {
+  "file": "msci/price-usd-daily/920800.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=920800",
+  "gruppo": "base",
+  "sha256": "0f31675ce1bdbaa9f1760bfdd5dfe4291ad7749ff3ad9c096d0008098cec01b1"
+ },
+ {
+  "file": "msci/price-usd-daily/934400.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=934400",
+  "gruppo": "base",
+  "sha256": "11fcd5905e9857eeef41545e76ecef04e911e172929048d44adc9c20d912d872"
+ },
+ {
+  "file": "msci/price-usd-daily/955400.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=955400",
+  "gruppo": "base",
+  "sha256": "965818b9eceb13907781eba5fd86e078bc3b1d2185954de5e56eb58796d38859"
+ },
+ {
+  "file": "msci/price-usd-daily/957800.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=957800",
+  "gruppo": "base",
+  "sha256": "dca367669e6596b551617cb82df8900294c244a8287513798100d30a78a94177"
+ },
+ {
+  "file": "msci/price-usd-daily/975200.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=975200",
+  "gruppo": "base",
+  "sha256": "af0de545dedd4943681d6b9a5b6982ad2eddd8789138dd43fd0613eacbe90d47"
+ },
+ {
+  "file": "msci/price-usd-daily/975600.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=975600",
+  "gruppo": "base",
+  "sha256": "68ddbfc17000ace66e5d2f4b5bf8a47533ce63da7549164275f0d5c45e80fbaa"
+ },
+ {
+  "file": "msci/price-usd-daily/998100.json",
+  "url": "https://app2.msci.com/products/service/index/indexmaster/getLevelDataForGraph?currency_symbol=USD&index_variant=STRD&start_date=20071201&end_date=20240430&data_frequency=DAILY&baseValue=false&index_codes=998100",
+  "gruppo": "base",
+  "sha256": "20743d689f07938821e04ab6cfac565831cacffee023e162a5a0d17a98dd18d1"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/US2.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/US2.csv",
+  "gruppo": "base",
+  "sha256": "a0ad3b69e0afe568236f553f700b8474b364ec537a087b45244e3f6d87f1c303"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/US10.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/US10.csv",
+  "gruppo": "base",
+  "sha256": "bfe2cb8e457709261d5e4dc2578d73a8c36f814e4d109db15787a676125391b8"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/US20.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/US20.csv",
+  "gruppo": "base",
+  "sha256": "8f5a9270d2b234f219c2c1285af89e1960ba99eb118f1d5c98563f23de3315d4"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/SHATZ.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/SHATZ.csv",
+  "gruppo": "base",
+  "sha256": "efee23bd0e42840df3ddf55219d71542af1f375f5ac4039ba5043cd95f90ed84"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/BUND.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BUND.csv",
+  "gruppo": "base",
+  "sha256": "73814080f7f3558398ab979bf09550c2a6f67a134ee030b31594e451e552cc25"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/BUXL.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/BUXL.csv",
+  "gruppo": "base",
+  "sha256": "76f262d782e07899c3e9bb3d5aa8a1260144131387ffb42c42fd89b265a90488"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/GILT.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/GILT.csv",
+  "gruppo": "base",
+  "sha256": "849f279faab9f7be8f8ae00e10bb6354e76d76b2ce37eda5626fb2ed77def1e1"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/JGB.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/JGB.csv",
+  "gruppo": "base",
+  "sha256": "2f12c32c5430ea740b56ab8379a57682626c3fb2f1a5ed05337d584a9548e9da"
+ },
+ {
+  "file": "cambi/fred-DEXUSEU.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSEU&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "3a5f4224678dc3c25fee6e06821d25cf3d3abaac67338eb3a5c9cc7bd6e7eafd"
+ },
+ {
+  "file": "cambi/fred-DEXUSUK.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXUSUK&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "d586c3b424087e9a3fe12507af924116ed2f872bad1aa98c99ea17b86f784d0b"
+ },
+ {
+  "file": "cambi/fred-DEXJPUS.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "fb0a8123daa0a6c394b650c126c5f0a6547e598ce35c6b6c182ad25888a83c5c"
+ },
+ {
+  "file": "tassi/fred-SOFR.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "285958e30db1441b5d8181ceccd8536c7ff4a217a0f9227ce74e23ca7cba1cce"
+ },
+ {
+  "file": "tassi/fred-DFF.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "8a124580fb963e6152c9652542289e16b3ab38d1f2b636a70aa45d8d11ccc440"
+ },
+ {
+  "file": "tassi/fred-IUDSOIA.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IUDSOIA&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "base",
+  "sha256": "540980ff73cf20606bc40b3a3abefa530b00dcdfe986b8afb47cfa7df34e887f"
+ },
+ {
+  "file": "tassi/ecb-estr.csv",
+  "url": "https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&startPeriod=2019-10-01&endPeriod=2024-04-30",
+  "gruppo": "base",
+  "sha256": "6897649d3b58e236289705af973f2c98006a89928ad75118ecc2b4c710992043"
+ },
+ {
+  "file": "tassi/ecb-eonia.csv",
+  "url": "https://data-api.ecb.europa.eu/service/data/EON/D.EONIA_TO.RATE?format=csvdata&startPeriod=2007-01-01&endPeriod=2022-01-03",
+  "gruppo": "base",
+  "sha256": "a95305ad7a9b3b36784c6ebf1370566396d795b14a983217e946a2dfa782c164"
+ },
+ {
+  "file": "tassi/boj-call-rate.csv",
+  "url": "https://www.stat-search.boj.or.jp/api/v1/getDataCode?format=csv&lang=en&db=FM01&code=STRDCLUCON&startDate=200701&endDate=202404",
+  "gruppo": "base",
+  "sha256": "bc86d1fb2b8715089ae50ea6cf892f6b671c633536824e6a2f25fa65457fbbed",
+  "impronta_su": "date_valori_boj"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/fx_prices_csv/EURUSD.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/EURUSD.csv",
+  "gruppo": "verifiche",
+  "sha256": "e78ab798d8f67143fe9c0c2ce11151af711e0bb23ee96f675eab4913aa4ac41d"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/fx_prices_csv/GBPUSD.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/GBPUSD.csv",
+  "gruppo": "verifiche",
+  "sha256": "777c21ea8d06a4416607ce3001b443640e6665fc7095bf63ce22e5148feba2de"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/fx_prices_csv/JPYUSD.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/fx_prices_csv/JPYUSD.csv",
+  "gruppo": "verifiche",
+  "sha256": "4b12e1298430dafa3a121cd7ef2649c4cf90763fa14c0a0f3caf5db861227ba5"
+ },
+ {
+  "file": "pysystemtrade-bbf5cf8/multiple_prices_csv/US30.csv",
+  "url": "https://raw.githubusercontent.com/pst-group/pysystemtrade/bbf5cf823e16be1cca27493a94099eb8cf33f6e7/data/futures/multiple_prices_csv/US30.csv",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/fred-DGS2.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/fred-DGS10.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/fred-DGS30.csv",
+  "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2007-01-01&coed=2024-04-30",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/ecb-yc-2Y.csv",
+  "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_2Y?startPeriod=2007-01-01&endPeriod=2024-04-30&format=csvdata",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/ecb-yc-10Y.csv",
+  "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_10Y?startPeriod=2007-01-01&endPeriod=2024-04-30&format=csvdata",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/ecb-yc-30Y.csv",
+  "url": "https://data-api.ecb.europa.eu/service/data/YC/B.U2.EUR.4F.G_N_A.SV_C_YM.SR_30Y?startPeriod=2007-01-01&endPeriod=2024-04-30&format=csvdata",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/boe-IUDMNPY.csv",
+  "url": "https://www.bankofengland.co.uk/boeapps/database/_iadb-fromshowcolumns.asp?csv.x=yes&Datefrom=01/Jan/2007&Dateto=30/Apr/2024&SeriesCodes=IUDMNPY&CSVF=TN&UsingCodes=Y&VPD=Y&VFD=N",
+  "gruppo": "verifiche",
+  "user_agent": "ntsg-replication"
+ },
+ {
+  "file": "esterni/mof-jgbcme-all.csv",
+  "url": "https://www.mof.go.jp/english/policy/jgbs/reference/interest_rate/historical/jgbcme_all.csv",
+  "gruppo": "verifiche"
+ },
+ {
+  "file": "esterni/ishares-urth-holdings.csv",
+  "url": "https://www.ishares.com/us/products/239696/ishares-msci-world-etf/latest-holdings.csv",
+  "gruppo": "verifiche"
+ }
+]
